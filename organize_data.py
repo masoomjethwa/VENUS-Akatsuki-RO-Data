@@ -88,7 +88,7 @@ def main():
 
     # The content of the 'files.txt' provided by the user
     files_list_content = """
-    Directory: C:\\Users\\VASCSC\\Desktop\\venus\\Akatsuki\\Data
+    Directory: path/to/files
 
     Mode                 LastWriteTime         Length Name
     ----                 -------------         ------ ----
